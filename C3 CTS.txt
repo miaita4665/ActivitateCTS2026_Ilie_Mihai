@@ -1,0 +1,47 @@
+Atunci cand am constante sa le am cumva separate ca sa le pot accesa usor
+Variabile declarate inainte de utilizare
+Pentru lizibilitate foloesc mereu this si super
+Metode in general cu maxim 2 parametrii
+Sa nu am metode prea lungi(cat un ecran) general 2
+Complexitatea numarul de operatii
+Complexitatea sa fie invers proportionala cu nr de linii
+
+Complexitatea ciclomatica(da nr minim de teste)
+M=A-N+2
+A=arce
+N=nr noduri=instructiune
+arcele=flowul intre instructiuni
+
+Testarea Unitara
+
+Toate metodele din clasa se refera la clasa
+Sa nu avem clase generice
+Incerc sa foloesc obiecte nu tipuri primitive, pt obiecte mai am si anumite functionalitati
+Organizare in pachete
+
+Sa nu am cod in comentarii
+
+TDD(test driven development)
+Dezvoltare bazata pe teste deja reaizate
+
+Refactoring
+Imbunatarie(tehnologie sau orice alta imbunatarie)
+
+Code Review
+O alta perspectiva asupra codului in asa fel incat sa il imubnatatesc
+
+Pair programming
+Colaborare asupra unei probelme
+
+
+------------------------------
+
+Design Paterns
+
+1 Creationale(construire clase)
+2 Structurale(relatii intre clase)
+
+Avantaje
+
+Comunicare usoara cu alte persoane
+Realizare documentatiei tehnice
